@@ -1,0 +1,117 @@
+{
+  "candidates": [
+    {
+      "id": "cand-001",
+      "firstName": "Elif",
+      "lastName": "Yılmaz",
+      "email": "elif.yilmaz@example.com",
+      "phone": "+90 532 000 00 00",
+      "city": "İstanbul",
+      "country": "Türkiye",
+      "headline": "Kıdemli İnsan Kaynakları Uzmanı",
+      "summary": "İşe alım, yetenek yönetimi ve çalışan deneyimi alanlarında 8 yıllık deneyime sahip. Çok kültürlü ekiplerle çalışmış, veri odaklı işe alım süreçleri tasarlamıştır.",
+      "skills": [
+        "Yetenek Kazanımı",
+        "Mülakat Yönetimi",
+        "HR Analytics",
+        "İşveren Markası",
+        "SAP SuccessFactors"
+      ],
+      "languages": [
+        {
+          "name": "Türkçe",
+          "level": "Ana dil"
+        },
+        {
+          "name": "English",
+          "level": "İleri"
+        },
+        {
+          "name": "Deutsch",
+          "level": "B2"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Senior Talent Acquisition Specialist",
+          "company": "Nova Teknoloji A.Ş.",
+          "period": "2021 – 2025",
+          "details": "Uçtan uca işe alım süreçlerini yönetti. Teknik ve idari pozisyonlarda işe alım süresini %24 azalttı. Yönetici değerlendirme raporları hazırladı."
+        },
+        {
+          "role": "İnsan Kaynakları Uzmanı",
+          "company": "Marmara Endüstri",
+          "period": "2017 – 2021",
+          "details": "İşe alım, oryantasyon ve performans değerlendirme süreçlerinde görev aldı. 300+ çalışanlı organizasyona destek verdi."
+        }
+      ],
+      "education": [
+        {
+          "degree": "İşletme, Lisans",
+          "institution": "İstanbul Üniversitesi",
+          "period": "2013 – 2017"
+        }
+      ],
+      "certifications": [
+        "İnsan Kaynakları Yönetimi Sertifikası",
+        "Structured Interviewing — 2022"
+      ]
+    },
+    {
+      "id": "cand-002",
+      "firstName": "Mert",
+      "lastName": "Schneider",
+      "email": "mert.schneider@example.com",
+      "phone": "+90 555 111 22 33",
+      "city": "Bursa",
+      "country": "Türkiye",
+      "headline": "Üretim Planlama Mühendisi",
+      "summary": "Otomotiv ve endüstriyel üretim ortamlarında kapasite planlama, süreç iyileştirme ve ERP uygulamalarında deneyimli mühendis.",
+      "skills": [
+        "SAP",
+        "Üretim Planlama",
+        "Lean Manufacturing",
+        "Excel",
+        "Problem Solving"
+      ],
+      "languages": [
+        {
+          "name": "Türkçe",
+          "level": "İleri"
+        },
+        {
+          "name": "Deutsch",
+          "level": "Ana dil"
+        },
+        {
+          "name": "English",
+          "level": "B2"
+        }
+      ],
+      "experience": [
+        {
+          "role": "Üretim Planlama Mühendisi",
+          "company": "Anadolu Otomotiv",
+          "period": "2022 – 2025",
+          "details": "Haftalık üretim planlarını hazırladı, stok seviyelerini takip etti ve darboğaz analizleri gerçekleştirdi."
+        },
+        {
+          "role": "Planlama Uzman Yardımcısı",
+          "company": "Teknik Parça GmbH",
+          "period": "2019 – 2022",
+          "details": "ERP verilerinin doğruluğunu kontrol etti ve tedarik zinciri ekibiyle koordinasyon sağladı."
+        }
+      ],
+      "education": [
+        {
+          "degree": "Endüstri Mühendisliği, Lisans",
+          "institution": "Bursa Uludağ Üniversitesi",
+          "period": "2015 – 2019"
+        }
+      ],
+      "certifications": [
+        "Lean Six Sigma Yellow Belt"
+      ]
+    }
+  ]
+}
