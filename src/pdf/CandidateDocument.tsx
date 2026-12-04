@@ -14,19 +14,21 @@ import type {
   BrandSettings
 } from "../types/candidate";
 
+
 Font.register({
   family: "NotoSans",
   fonts: [
     {
-      src: "/fonts/NotoSans-Regular.ttf",
+      src: `${import.meta.env.BASE_URL}fonts/NotoSans-Regular.ttf`,
       fontWeight: 400
     },
     {
-      src: "/fonts/NotoSans-Bold.ttf",
+      src: `${import.meta.env.BASE_URL}fonts/NotoSans-Bold.ttf`,
       fontWeight: 700
     }
   ]
 });
+
 
 const styles = StyleSheet.create({
   page: {
