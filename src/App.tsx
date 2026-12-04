@@ -1,6 +1,6 @@
 
 import { useEffect, useMemo, useState } from "react";
-import { PDFDownloadLink, PDFViewer } from "@react-pdf/renderer";
+import { PDFDownloadLink, PDFViewer, BlobProvider } from "@react-pdf/renderer";
 import CandidateDocument from "./pdf/CandidateDocument";
 import { getProfile, type ProfileMode } from "./services/anonymize";
 import { candidatesToCsv, downloadCsv } from "./services/csvService";
@@ -623,27 +623,53 @@ async function resetDemo() {
             </div>
           </div>
 
-          <div className="pdf-frame">
-            {pdfDocument ? (
-              <PDFViewer
-                key={`${selectedId}-${mode}-${brand.primaryColor}-${brand.companyName}-${brand.logoText}`}
-                width="100%"
-                height="100%"
-                showToolbar
-              >
-                {pdfDocument}
-              </PDFViewer>
-            ) : (
-              <div className="empty-preview">
-                Henüz aday bulunmuyor. Yeni aday ekleyerek başlayın.
-              </div>
-            )}
-          </div>
+         <div className="pdf-frame">
+  {pdfDocument ? (
+    <>
+      {/* Просмотр для компьютера */}
+      <div className="pdf-desktop-preview">
+        <PDFViewer
+          key={`${selectedId}-${mode}-${brand.primaryColor}-${brand.companyName}-${brand.logoText}`}
+          width="100%"
+          height="100%"
+          showToolbar
+        >
+          {pdfDocument}
+        </PDFViewer>
+      </div>
 
-          <div className="preview-footer">
-            <span>PDF içeriği seçilebilir metin olarak oluşturulur.</span>
-            <span>Türkçe + Deutsch karakter desteği</span>
-          </div>
+      {/* Открытие PDF на телефоне */}
+      <div className="pdf-mobile-preview">
+        <BlobProvider document={pdfDocument}>
+          {({ url, loading, error }) => {
+            if (loading) {
+              return <p>PDF hazırlanıyor…</p>;
+            }
+
+            if (error || !url) {
+              return <p>PDF oluşturulamadı. Lütfen tekrar deneyin.</p>;
+            }
+
+            return (
+              <a
+                href={url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mobile-pdf-open"
+              >
+                PDF'yi aç
+              </a>
+            );
+          }}
+        </BlobProvider>
+      </div>
+    </>
+  ) : (
+    <div className="empty-preview">
+      Henüz aday bulunmuyor. Yeni aday ekleyerek başlayın.
+    </div>
+  )}
+</div>
         </section>
       </section>
 
